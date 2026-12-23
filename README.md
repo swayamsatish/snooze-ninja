@@ -18,6 +18,8 @@ Key features
 • Puzzle Lock: Requires you to solve a quick, simple button pattern on top of the gadget before the alarm stops.
 • Gentle Wake Mode: Plays cheerful, upbeat music that slowly gets louder instead of a scary, loud beep.
 • Carpet Climber: Built with rugged rubber wheels that easily roll over thick rugs, wooden floors, and cables.
+• Nightlight Glow: Lights up softly in the dark so you don't stub your toe while chasing it.
+
 Made by
 
 Swayam Satish
